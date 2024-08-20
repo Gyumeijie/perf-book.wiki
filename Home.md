@@ -7,3 +7,6 @@ https://www.scss.tcd.ie/Jeremy.Jones/VivioJS/caches/MESI.htm (动画模拟MESI�
 
 
 https://mirrors.edge.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html（深入理解并行编程）
+
+
+https://easyperf.net/notes/
