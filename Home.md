@@ -10,3 +10,5 @@ https://mirrors.edge.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfboo
 
 
 https://easyperf.net/notes/
+
+https://agner.org/optimize/ (Optimized C++ series)
